@@ -1,0 +1,6 @@
+{
+  "name": "ISMT College",
+  "description": "Empowering Students Through Quality Education. Official portal of ISMT College, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
